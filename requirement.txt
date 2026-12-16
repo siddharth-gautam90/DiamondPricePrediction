@@ -1,0 +1,3 @@
+setuptools
+
+-e . # this is already connect with setup.py file
