@@ -219,5 +219,5 @@ Through this project, I explored and implemented:
 ## Author
 
 **Siddharth Gautam**
-
+Protype link : http://127.0.0.1:5000/predict
 GitHub: https://github.com/siddharth-gautam90
