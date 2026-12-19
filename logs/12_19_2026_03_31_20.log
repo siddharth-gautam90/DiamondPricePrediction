@@ -1,0 +1,14 @@
+[2026-12-19 03:31:21,212] 164 numexpr.utils - INFO - NumExpr defaulting to 8 threads.
+[2026-12-19 03:31:21,740] 97 werkzeug - WARNING -  * Debugger is active!
+[2026-12-19 03:31:21,767] 97 werkzeug - INFO -  * Debugger PIN: 568-769-748
+[2026-12-19 03:34:40,694] 97 werkzeug - INFO - 127.0.0.1 - - [19/Dec/2026 03:34:40] "[33mGET /predict](http://127.0.0.1:5000/predict) HTTP/1.1[0m" 404 -
+[2026-12-19 03:34:40,767] 97 werkzeug - INFO - 127.0.0.1 - - [19/Dec/2026 03:34:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2026-12-19 03:35:43,021] 97 werkzeug - INFO - 127.0.0.1 - - [19/Dec/2026 03:35:43] "GET /predict HTTP/1.1" 200 -
+[2026-12-19 03:43:07,962] 25 root - INFO - Loading preprocessor and trained model
+[2026-12-19 03:43:16,925] 97 werkzeug - INFO - 127.0.0.1 - - [19/Dec/2026 03:43:16] "POST /predict HTTP/1.1" 200 -
+[2026-12-19 03:44:22,246] 25 root - INFO - Loading preprocessor and trained model
+[2026-12-19 03:44:22,279] 97 werkzeug - INFO - 127.0.0.1 - - [19/Dec/2026 03:44:22] "POST /predict HTTP/1.1" 200 -
+[2026-12-19 03:45:33,336] 25 root - INFO - Loading preprocessor and trained model
+[2026-12-19 03:45:33,364] 97 werkzeug - INFO - 127.0.0.1 - - [19/Dec/2026 03:45:33] "POST /predict HTTP/1.1" 200 -
+[2026-12-19 03:46:46,825] 25 root - INFO - Loading preprocessor and trained model
+[2026-12-19 03:46:46,854] 97 werkzeug - INFO - 127.0.0.1 - - [19/Dec/2026 03:46:46] "POST /predict HTTP/1.1" 200 -
