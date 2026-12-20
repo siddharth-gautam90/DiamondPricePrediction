@@ -18,6 +18,7 @@ This project explores how regression algorithms can learn relationships between 
 
 ## Technologies Used
 
+<<<<<<< HEAD
 | Technology | Purpose |
 |---|---|
 | Python | Core programming language |
@@ -29,6 +30,19 @@ This project explores how regression algorithms can learn relationships between 
 | Flask | Web application development |
 | HTML/CSS | Web interface |
 | Git & GitHub | Version control and project hosting |
+=======
+| Technology   | Purpose                                 |
+| ------------ | --------------------------------------- |
+| Python       | Core programming language               |
+| Pandas       | Data manipulation and analysis          |
+| NumPy        | Numerical computations                  |
+| Matplotlib   | Data visualisation                      |
+| Seaborn      | Exploratory data analysis               |
+| Scikit-learn | Data preprocessing and Machine Learning |
+| Flask        | Web application development             |
+| HTML/CSS     | Web interface                           |
+| Git & GitHub | Version control and project hosting     |
+>>>>>>> 7b2a29b (Improve model training and enhance UI)
 
 ## Dataset Description
 
@@ -36,6 +50,7 @@ The project uses a gemstone dataset containing diamond characteristics and their
 
 ### Input Features
 
+<<<<<<< HEAD
 | Feature | Description |
 |---|---|
 | Carat | Weight of the diamond |
@@ -47,6 +62,19 @@ The project uses a gemstone dataset containing diamond characteristics and their
 | X | Length in mm |
 | Y | Width in mm |
 | Z | Depth in mm |
+=======
+| Feature | Description                                         |
+| ------- | --------------------------------------------------- |
+| Carat   | Weight of the diamond                               |
+| Cut     | Quality of the diamond cut                          |
+| Color   | Diamond colour grade                                |
+| Clarity | Diamond clarity grade                               |
+| Depth   | Total depth percentage                              |
+| Table   | Width of the top facet relative to the widest point |
+| X       | Length in mm                                        |
+| Y       | Width in mm                                         |
+| Z       | Depth in mm                                         |
+>>>>>>> 7b2a29b (Improve model training and enhance UI)
 
 **Target Variable:** `price`
 
@@ -80,10 +108,18 @@ Visualisations include:
 The preprocessing workflow includes:
 
 **Numerical Features**
+<<<<<<< HEAD
+=======
+
+>>>>>>> 7b2a29b (Improve model training and enhance UI)
 - Missing-value imputation using the median.
 - Feature scaling using StandardScaler.
 
 **Categorical Features**
+<<<<<<< HEAD
+=======
+
+>>>>>>> 7b2a29b (Improve model training and enhance UI)
 - Missing-value imputation using the most frequent value.
 - Ordinal encoding for cut, colour and clarity.
 - Feature scaling using StandardScaler.
@@ -94,12 +130,21 @@ Scikit-learn's `Pipeline` and `ColumnTransformer` are used to organise the prepr
 
 The project explores four regression algorithms:
 
+<<<<<<< HEAD
 | Algorithm | Description |
 |---|---|
 | Linear Regression | Models linear relationships between input features and the target |
 | Lasso Regression | Uses L1 regularisation |
 | Ridge Regression | Uses L2 regularisation |
 | ElasticNet Regression | Combines L1 and L2 regularisation |
+=======
+| Algorithm             | Description                                                       |
+| --------------------- | ----------------------------------------------------------------- |
+| Linear Regression     | Models linear relationships between input features and the target |
+| Lasso Regression      | Uses L1 regularisation                                            |
+| Ridge Regression      | Uses L2 regularisation                                            |
+| ElasticNet Regression | Combines L1 and L2 regularisation                                 |
+>>>>>>> 7b2a29b (Improve model training and enhance UI)
 
 ### 5. Model Evaluation
 
@@ -166,9 +211,8 @@ Follow these steps to run the project locally.
 ### 1. Clone the repository
 
 ```bash
-git clone  https://github.com/siddharth-gautam90/Diamond-Price-Prediction.git
-```
-```
+git clone https://github.com/siddharth-gautam90/Diamond-Price-Prediction.git
+
 
 ### 2. Navigate to the project directory
 
@@ -216,8 +260,25 @@ Through this project, I explored and implemented:
 - Flask integration with a Machine Learning prediction pipeline.
 - Git and GitHub project management.
 
+<<<<<<< HEAD
 ## Author
 
 **Siddharth Gautam**
 Project link : http://127.0.0.1:5000/predict
 GitHub: https://github.com/siddharth-gautam90
+=======
+
+## Project Status
+
+The core Machine Learning implementation and Flask application have been developed. GitHub publication and cloud deployment are the next steps.
+
+## Author
+
+**Siddharth Gautam**
+
+GitHub: https://github.com/siddharth-gautam90
+
+---
+
+_This project was developed as a practical exploration of Machine Learning, regression algorithms and end-to-end application development._
+>>>>>>> 7b2a29b (Improve model training and enhance UI)

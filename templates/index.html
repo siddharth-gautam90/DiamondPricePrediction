@@ -1,13 +1,350 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Diamond Price Prediction</title>
-  </head>
-  <body>
-    <h1>Diamond Price Prediction</h1>
-    <p>Predict diamond prices using your trained ML pipeline.</p>
-    <a href="/predict">Go to Prediction Form</a>
-  </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Diamond Studio | AI Price Prediction</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #090a0c;
+            color: #f5f5f5;
+            font-family: 'DM Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            width: 500px;
+            height: 500px;
+            background: #c6a96c;
+            opacity: 0.07;
+            filter: blur(150px);
+            top: -200px;
+            right: -100px;
+            pointer-events: none;
+        }
+
+        nav {
+            height: 85px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 8%;
+            border-bottom: 1px solid #252525;
+            position: relative;
+            z-index: 5;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 25px;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: #c6a96c;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #d8d8d8;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #c6a96c;
+        }
+
+        .hero {
+            min-height: 650px;
+            padding: 100px 8%;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .eyebrow {
+            color: #c6a96c;
+            font-size: 12px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(48px, 6vw, 76px);
+            line-height: 1.13;
+            font-weight: 500;
+            margin-bottom: 25px;
+        }
+
+        h1 span {
+            color: #c6a96c;
+            font-style: italic;
+        }
+
+        .hero-text {
+            color: #a5a5a5;
+            font-size: 16px;
+            line-height: 1.9;
+            max-width: 520px;
+            margin-bottom: 35px;
+        }
+
+        .primary-btn {
+            display: inline-block;
+            padding: 16px 30px;
+            background: #c6a96c;
+            color: #111;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+        .primary-btn:hover {
+            background: #e2c88f;
+            transform: translateY(-4px);
+            box-shadow: 0 10px 30px #c6a96c30;
+        }
+
+        .hero-gallery {
+            position: relative;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .hero-gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            filter: brightness(0.85);
+            transition: 0.5s;
+            animation: float 5s ease-in-out infinite;
+        }
+
+        .hero-gallery img:hover {
+            filter: brightness(1.1);
+            transform: scale(1.04);
+        }
+
+        .hero-gallery img:nth-child(2) {
+            margin-top: 45px;
+            animation-delay: 1s;
+        }
+
+        .hero-gallery img:nth-child(3) {
+            animation-delay: 2s;
+        }
+
+        .hero-gallery img:nth-child(4) {
+            margin-top: 45px;
+            animation-delay: 1.5s;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-13px);
+            }
+        }
+
+        .section {
+            padding: 85px 8%;
+            border-top: 1px solid #242424;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .section-subtitle {
+            color: #999;
+            text-align: center;
+            margin-bottom: 50px;
+            line-height: 1.7;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .feature-card {
+            background: #111315;
+            border: 1px solid #292929;
+            padding: 35px 25px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            border-color: #c6a96c;
+            transform: translateY(-8px);
+        }
+
+        .feature-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .feature-card p {
+            color: #999;
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        footer {
+            padding: 30px 8%;
+            text-align: center;
+            color: #777;
+            border-top: 1px solid #242424;
+            font-size: 13px;
+        }
+
+        @media(max-width: 850px) {
+            .hero {
+                grid-template-columns: 1fr;
+                padding-top: 70px;
+            }
+
+            .hero-gallery {
+                max-width: 600px;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media(prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation: none !important;
+                transition: none !important;
+                scroll-behavior: auto !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">DIAMOND<span>.</span>STUDIO</div>
+        <a href="/predict">Prediction Studio ↗</a>
+    </nav>
+
+    <section class="hero">
+
+        <div>
+            <div class="eyebrow">Intelligence meets brilliance</div>
+
+            <h1>
+                Discover the<br>
+                value of <span>brilliance.</span>
+            </h1>
+
+            <p class="hero-text">
+                Explore intelligent diamond price estimation powered by
+                machine learning. Enter diamond specifications and receive
+                an estimated price through our trained prediction model.
+            </p>
+
+            <a href="/predict" class="primary-btn">
+                Explore Prediction Studio →
+            </a>
+        </div>
+
+        <div class="hero-gallery">
+
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=85"
+                 alt="Diamond jewellery">
+
+            <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=700&q=85"
+                 alt="Luxury gemstone jewellery">
+
+            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=85"
+                 alt="Elegant diamond jewellery">
+
+            <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=700&q=85"
+                 alt="Diamond collection">
+
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <h2 class="section-title">Beyond the ordinary</h2>
+
+        <p class="section-subtitle">
+            A machine learning application designed to explore diamond
+            characteristics and estimate their market price.
+        </p>
+
+        <div class="features">
+
+            <div class="feature-card">
+                <h3>01. Smart Analysis</h3>
+                <p>
+                    Analyse diamond specifications, including carat,
+                    dimensions, cut, colour and clarity.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>02. ML Prediction</h3>
+                <p>
+                    Generate estimated diamond prices using a trained
+                    machine learning regression pipeline.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>03. Simple Experience</h3>
+                    An intuitive interface makes it easier to submit
+                    specifications and view prediction results.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        Diamond Studio · Machine Learning Project · Built with Python & Flask
+    </footer>
+
+</body>
 </html>
