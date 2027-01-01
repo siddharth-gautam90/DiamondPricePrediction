@@ -1,3 +1,24 @@
-venv/ # this means that yah file github pr nhi jaana chahiye
+# Python cache files
+__pycache__/
+*.py[cod]
 
-# github se ignone bali chij setupmkrna hai 
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
