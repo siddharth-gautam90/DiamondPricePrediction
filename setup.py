@@ -18,6 +18,6 @@ setup(
     version='0.0.1',
     author='Siddharth',
     author_email='siddhrthgutam@gmail.com',
-    install_requires=get_requirements('requirement.txt'),
+    install_requires=get_requirements('requirements.txt'),
     packages=find_packages()
 )
